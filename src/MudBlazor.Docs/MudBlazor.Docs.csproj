@@ -72,7 +72,7 @@
     <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="11.0.0" />
     <PackageReference Include="Markdig" Version="1.6.0" />
     <PackageReference Include="NetEscapades.EnumGenerators.Generators" Version="1.0.0-beta21" PrivateAssets="all" />
-    <PackageReference Include="MudBlazor" Version="9.0.0" />
+    <PackageReference Include="MudBlazor" Version="9.14.0" />
   </ItemGroup>
 
   <!--Project dependencies-->
@@ -81,8 +81,6 @@
     <ProjectReference Include="../MudBlazor.Examples.Data/MudBlazor.Examples.Data.csproj" />
     <ProjectReference Include="../MudBlazor.Analyzers/MudBlazor.Analyzers.csproj" PrivateAssets="all" ReferenceOutputAssembly="false" OutputItemType="Analyzer" />
     <ProjectReference Include="../MudBlazor.Docs.Compiler/MudBlazor.Docs.Compiler.csproj" PrivateAssets="all" ReferenceOutputAssembly="false" />
-    <ProjectReference Include="../MudBlazor.SourceGenerator/MudBlazor.SourceGenerator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
-    <ProjectReference Include="..\MudBlazor.Analyzers\MudBlazor.Analyzers.csproj" PrivateAssets="all" ReferenceOutputAssembly="false" OutputItemType="Analyzer" />
   </ItemGroup>
 
   <!--Dont Include in build output-->

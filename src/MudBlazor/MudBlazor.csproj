@@ -3,7 +3,7 @@
   <PropertyGroup>
     <TargetFrameworks>net8.0;net9.0;net10.0;$(PrimaryTargetFramework)</TargetFrameworks>
     <Nullable>enable</Nullable>
-    <AssemblyVersion>9.0.0.0</AssemblyVersion>
+    <AssemblyVersion>9.14.0.0</AssemblyVersion>
     <EnumGenerator_ForceInternal>true</EnumGenerator_ForceInternal>
   </PropertyGroup>
 

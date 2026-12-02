@@ -28,12 +28,12 @@ namespace MudBlazor.Docs.Components
         private bool _displayView;
         private string _componentName;
         //private bool _renderAds;
-        private bool _adBlockerDetected;
+        //private bool _adBlockerDetected;
         [Inject] NavigationManager NavigationManager { get; set; }
 
         [Inject] private IDocsNavigationService DocsService { get; set; }
         [Inject] private IRenderQueueService RenderQueue { get; set; }
-        [Inject] private IAdBlockDetectionService AdBlockDetection { get; set; }
+        //[Inject] private IAdBlockDetectionService AdBlockDetection { get; set; }
         [Parameter] public RenderFragment ChildContent { get; set; }
 
         private bool _contentDrawerOpen = true;
@@ -65,9 +65,7 @@ namespace MudBlazor.Docs.Components
             var anchor = uri.Fragment.TrimStart('#');
             if (!string.IsNullOrEmpty(anchor))
             {
-                var anchors = relativePath.Split(new[] { "#" }, StringSplitOptions.RemoveEmptyEntries);
-                _anchor = anchors.Count() > 1 ? anchors[1] : anchors[0];
-                //_anchor = anchor;
+                _anchor = anchor;
             }
         }
 
